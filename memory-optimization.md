@@ -21,7 +21,7 @@
 #### 메모리 사용량 비교 (Before vs After)
 
 **Before (메모리 제한 없음):**
-![Before](troubleshooting/deployment-memory-overload/images/before.png)
+![Before](images/trouble-shooting/deployment-resource-overloaded/before.png)
 
 - kafka: 943.8MiB 사용 (제한 없음)
 - zookeeper: 814.6MiB 사용 (제한 없음)
@@ -29,7 +29,7 @@
 - 총 메모리 사용량이 시스템 한계 초과
 
 **After (메모리 제한 적용):**
-![After](troubleshooting/deployment-memory-overload/images/after.png)
+![After](images/trouble-shooting/deployment-resource-overloaded/after.png)
 
 - kafka: 209.7MiB 사용 (900MiB 제한)
 - zookeeper: 67.7MiB 사용 (350MiB 제한)
@@ -83,7 +83,7 @@ services:
 **t3.small → m5.large**로 업그레이드하여 근본적인 해결
 
 **m5.large 환경에서의 안정화 결과:**
-![After m5.large](troubleshooting/deployment-memory-overload/images/after-2.png)
+![After m5.large](images/trouble-shooting/deployment-resource-overloaded/after-2.png)
 
 - **blue-green 배포 진행 중**: 두 개의 threadly-service 컨테이너 동시 실행
     - app-green: 371.3MiB / 600MiB (61.89% 사용)
