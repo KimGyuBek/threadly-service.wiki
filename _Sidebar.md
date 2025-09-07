@@ -1,24 +1,24 @@
-## [홈](Home.md)
+## [홈]
 
 ---
 
-## [프로젝트](project/project.md)
+## [프로젝트]
 
 ---
 
-## [규칙 및 서비스 정책](service-policies/policies.md)
+## [규칙 및 서비스 정책]
 
 ---
 
-## [threadly-service](threadly-service/threadly-service.md)
+## [threadly-service]
 
 ---
 
-## [notification-service](notification-service/notification-service.md)
+## [notification-service]
 
 ---
 
-## [트러블 슈팅](troubleshooting/troubleshotting.md)
+## [트러블 슈팅]
 
 - [배포 중 서버 다운](서비스-추가로-인한-운영-서버-다운-트러블-슈팅)
 
