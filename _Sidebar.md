@@ -20,7 +20,7 @@
 
 ## [트러블 슈팅](troubleshooting/troubleshotting.md)
 
-- [배포 중 서버 다운](troubleshooting/deployment-memory-overload)
+- [배포 중 서버 다운](troubleshooting/deployment-memory-overload/memory-optimization)
 
 ---
 
