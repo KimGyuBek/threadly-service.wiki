@@ -1,24 +1,26 @@
-* [홈](Home.md)
-
----
-* [프로젝트] 
+[홈](Home.md)
 
 ---
 
-* [규칙 및 서비스 정책]
- 
----
-
-* [threadly-service]
+[프로젝트](project/project.md)
 
 ---
 
-* [notification-service]
+[규칙 및 서비스 정책](service-policies/policies.md)
 
 ---
 
-* [트러블 슈팅](troubleshooting/troubleshotting.md)
-    * [배포 중 서버 다운](troubleshooting/deployment-memory-overload/memory-optimization.md)
+[threadly-service](threadly-service/threadly-service.md)
+
+---
+
+[notification-service](notification-service/notification-service.md)
+
+---
+
+[트러블 슈팅](troubleshooting/troubleshotting.md)
+
+- [배포 중 서버 다운](troubleshooting/deployment-memory-overload/memory-optimization.md)
 
 ---
 
