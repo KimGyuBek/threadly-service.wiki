@@ -20,7 +20,7 @@
 
 ## [트러블 슈팅](troubleshooting/troubleshotting.md)
 
-- [배포 중 서버 다운](memory-optimization)
+- [배포 중 서버 다운](서비스-추가로-인한-운영-서버-다운-트러블-슈팅)
 
 ---
 
