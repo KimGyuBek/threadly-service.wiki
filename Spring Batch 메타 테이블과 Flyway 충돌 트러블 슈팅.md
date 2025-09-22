@@ -1,8 +1,7 @@
 ## 문제 상황
 
 ### 증상
-- Job 실행 시 Spring Batch 자동 스키마 생성과 Flyway 마이그레이션이 충돌
-- 테이블 중복 생성 시도, DDL 실행 순서 불일치등의 에러 발생
+- Batch 실행 시 에러가 발생해 실행이 중단됨.
 
 ### 에러 로그
 ```
@@ -23,8 +22,8 @@ Caused by: org.postgresql.util.PSQLException: ERROR: relation "batch_job_instanc
 - 동시에 Spring Batch가 기본 메타 테이블 생성을 시도
 
 ### 2. 충돌로 인한 테이블 미생성
-- 에러 로그 중`batch_job_instance does not exist`: Batch가 Job 정보를 조회하려 했으나 테이블이 없어서 오류가 발생한다.
-- 두 설정이 충돌하여 Spring Batch가 기본 메타 테이블을 생성하지 못한 상태에서 Batch가 실행되어 오류가 발생
+- Flyway와 Spring Batch의 스키마 자동생성이 충돌하여 Batch 메타 테이블이 생성되지 않음
+- 에러 로그 중`batch_job_instance does not exist`: Batch가 Job 정보를 조회하려 했으나 테이블이 없어서 오류가 발생
 
 ---
 
